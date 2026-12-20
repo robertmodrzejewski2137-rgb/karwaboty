@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "boatrace",
+	"version": "${version}",
+	"name": "Boat Race Autopilot",
+	"description": "Autopilot do wyscigow lodek: lodka sama jedzie po lodzie (ice boat). Kompatybilny z Sodium.",
+	"authors": ["Ty"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.boatrace.BoatRaceClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.10",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"sodium": "*"
+	}
+}
